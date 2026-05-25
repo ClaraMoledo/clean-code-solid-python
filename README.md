@@ -77,7 +77,7 @@ cd seu-repositorio
 4. Execute o arquivo desejado:
 
 ```bash
-python nome_do_arquivo.py
+python exercicio01.py
 ```
 
 ---
