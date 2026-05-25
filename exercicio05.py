@@ -1,34 +1,25 @@
 # Exercício 5 — Melhorando uma classe com muitos atributos soltos
 
 class Cliente:
-    def __init__(self, nome, email, telefone, cpf):
+    def __init__(self, nome: str, email: str, telefone: str, cpf: str):
         self.nome = nome
         self.email = email
         self.telefone = telefone
         self.cpf = cpf
-
-
-def exibir_dados_cliente(cliente):
-    print("Nome:", cliente.nome)
-    print("E-mail:", cliente.email)
-    print("Telefone:", cliente.telefone)
-    print("CPF:", cliente.cpf)
-    print("-" * 30)
-
-
-cliente1 = Cliente(
-    "Clara",
-    "clara@email.com",
-    "(21) 99999-9999",
-    "123.456.789-00"
-)
-
-cliente2 = Cliente(
-    "João",
-    "joao@email.com",
-    "(21) 98888-8888",
-    "987.654.321-00"
-)
-
-exibir_dados_cliente(cliente1)
-exibir_dados_cliente(cliente2)
+ 
+    def exibir_dados(self) -> None:
+        print(f"Nome:     {self.nome}")
+        print(f"E-mail:   {self.email}")
+        print(f"Telefone: {self.telefone}")
+        print(f"CPF:      {self.cpf}")
+ 
+ 
+# Exemplo de uso
+print("\n=== Exercício 5 ===")
+cliente1 = Cliente("Ana Lima", "ana@email.com", "(21) 99999-0001", "111.222.333-44")
+cliente2 = Cliente("Carlos Souza", "carlos@email.com", "(21) 98888-0002", "555.666.777-88")
+ 
+print("-- Cliente 1 --")
+cliente1.exibir_dados()
+print("-- Cliente 2 --")
+cliente2.exibir_dados()

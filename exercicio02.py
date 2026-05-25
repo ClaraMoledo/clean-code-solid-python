@@ -1,14 +1,16 @@
 # Exercício 2 — Removendo código duplicado
 
-def calcular_preco_final(preco, taxa_desconto):
+def calcular_preco_com_desconto(preco: float, taxa_desconto: float) -> float:
     desconto = preco * taxa_desconto
     return preco - desconto
-
-
-preco_final_1 = calcular_preco_final(100, 0.10)
-preco_final_2 = calcular_preco_final(250, 0.10)
-preco_final_3 = calcular_preco_final(80, 0.10)
-
-print(preco_final_1)
-print(preco_final_2)
-print(preco_final_3)
+ 
+ 
+# Exemplo de uso
+print("\n=== Exercício 2 ===")
+preco_final_1 = calcular_preco_com_desconto(100, 0.10)
+preco_final_2 = calcular_preco_com_desconto(250, 0.10)
+preco_final_3 = calcular_preco_com_desconto(80, 0.10)
+print(f"Produto 1: R$ {preco_final_1:.2f}")
+print(f"Produto 2: R$ {preco_final_2:.2f}")
+print(f"Produto 3: R$ {preco_final_3:.2f}")
+ 
